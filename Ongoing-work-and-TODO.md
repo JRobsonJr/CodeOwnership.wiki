@@ -14,12 +14,12 @@ Issues:
 
 TODO:
 
+* Listar competências de cada classe (JAR)
+* Listar classes por aluno (JAR)
 * Ownership - incluir o conceito de edição. Considerando o que edita (Estratégia: Edição Inteligente)
 * Listar competências por aluno dono das classe (Ver estratégias de competência e de classe)
-* Detectar palavras chave - estratégias de recupearar a AST de Java ( http://javaparser.org/ )
+* Detectar palavras chave - estratégias de recuperar a AST de Java ( http://javaparser.org/ )
 
 FUTURO:
 
 * Detecção de Competência - (Estratégia: Palavras-chaves nas alterações)
-* Ferramenta para detectar os usuários de um git
-* Ferramenta para listar adições/alterações/commits
