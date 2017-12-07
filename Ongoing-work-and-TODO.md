@@ -7,18 +7,26 @@ Atualmente:
 * Detectar palavras chave - estratégias textual (Estratégia: Texto)
 * Preparar um repositório controlado
 * Ownership - incluir o conceito de edição. Inicialmente só o que edita (Estratégia: Edição Pura)
+* Listar competências por aluno dono das classe (Ver estratégias de competência e de classe)
 
 Issues:
 
 * Nomes duplicados - Precisa passar um mapeamento de usuários
 
+Exemplo de arquivo (nomes.txt):
+nome1,nome2,nome3
+nome1,nome2
+nome1,nome2,nome3,nome4
+
+O que estiver na mesma linha é mapeado para o mesmo usuário (e o primeiro nome)
+
 TODO:
 
-* Listar competências de cada classe (JAR)
-* Listar classes por aluno (JAR)
+* Listar competências de cada classe (linha de comando - JAR)
+* Listar classes por aluno (linha de comando - JAR)
 * Ownership - incluir o conceito de edição. Considerando o que edita (Estratégia: Edição Inteligente)
-* Listar competências por aluno dono das classe (Ver estratégias de competência e de classe)
 * Detectar palavras chave - estratégias de recuperar a AST de Java ( http://javaparser.org/ )
+* Criar uma interface Gráfica para o programa
 
 FUTURO:
 
