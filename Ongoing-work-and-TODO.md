@@ -22,11 +22,12 @@ O que estiver na mesma linha é mapeado para o mesmo usuário (e o primeiro nome
 
 TODO:
 
-* Listar competências de cada classe (linha de comando - JAR)
-* Listar classes por aluno (linha de comando - JAR)
+* Listar competências de cada classe (linha de comando)
+* Listar classes por aluno (linha de comando)
 * Detectar palavras chave - estratégias de recuperar a AST de Java ( http://javaparser.org/ )
 * Fazer uma avaliação inicial (projeto de demonstração)
 * Ownership - incluir o conceito de edição. Considerando o que edita (Estratégia: Edição Inteligente)
+* Fazer um jar
 * Criar uma interface Gráfica para o programa
 
 FUTURO:
