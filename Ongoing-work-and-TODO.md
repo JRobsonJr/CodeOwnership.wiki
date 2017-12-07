@@ -24,8 +24,9 @@ TODO:
 
 * Listar competências de cada classe (linha de comando - JAR)
 * Listar classes por aluno (linha de comando - JAR)
-* Ownership - incluir o conceito de edição. Considerando o que edita (Estratégia: Edição Inteligente)
 * Detectar palavras chave - estratégias de recuperar a AST de Java ( http://javaparser.org/ )
+* Fazer uma avaliação inicial (projeto de demonstração)
+* Ownership - incluir o conceito de edição. Considerando o que edita (Estratégia: Edição Inteligente)
 * Criar uma interface Gráfica para o programa
 
 FUTURO:
