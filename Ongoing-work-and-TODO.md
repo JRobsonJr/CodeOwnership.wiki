@@ -8,28 +8,26 @@ Atualmente:
 * Preparar um repositório controlado
 * Ownership - incluir o conceito de edição. Inicialmente só o que edita (Estratégia: Edição Pura)
 * Listar competências por aluno dono das classe (Ver estratégias de competência e de classe)
+* Nomes duplicados - Recebe um mapeamento de usuários (cada linha apresenta os diferentes nomes de um usuário separados por vírgula)
+* Listar competências de cada classe (linha de comando)
+* Listar classes por aluno (linha de comando)
+* Funciona por um jar
 
 Issues:
 
-* Nomes duplicados - Precisa passar um mapeamento de usuários
+* Resolver issue no uso de criação
 
-Exemplo de arquivo (nomes.txt):
-nome1,nome2,nome3
-nome1,nome2
-nome1,nome2,nome3,nome4
+Exception in thread "main" java.lang.NullPointerException
+	at codeOwnership.PairStudentArtifact.toString(PairStudentArtifact.java:30)
+	at codeOwnership.PairRepository.toString(PairRepository.java:70)
+	at app.App2.main(App2.java:71)
 
-O que estiver na mesma linha é mapeado para o mesmo usuário (e o primeiro nome)
 
 TODO:
 
-* Listar competências de cada classe (linha de comando)
-* Listar classes por aluno (linha de comando)
 * Detectar palavras chave - estratégias de recuperar a AST de Java ( http://javaparser.org/ )
-* Fazer uma avaliação inicial (projeto de demonstração)
 * Ownership - incluir o conceito de edição. Considerando o que edita (Estratégia: Edição Inteligente)
-* Fazer um jar
-* Criar uma interface Gráfica para o programa
 
 FUTURO:
 
-* Detecção de Competência - (Estratégia: Palavras-chaves nas alterações)
+* Criar uma interface Gráfica para o programa
